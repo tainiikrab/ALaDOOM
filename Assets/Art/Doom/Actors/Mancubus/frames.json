@@ -1,0 +1,22 @@
+{
+  "prefix": "MANF",
+  "name": "Mancubus",
+  "frames": [
+    { "file": "MANFA1", "frame": "A", "rotation": 1, "mirror": false },
+    { "file": "MANFA8A2", "frame": "A", "rotation": 2, "mirror": true },
+    { "file": "MANFA7A3", "frame": "A", "rotation": 3, "mirror": true },
+    { "file": "MANFA6A4", "frame": "A", "rotation": 4, "mirror": true },
+    { "file": "MANFA5", "frame": "A", "rotation": 5, "mirror": false },
+    { "file": "MANFA6A4", "frame": "A", "rotation": 6, "mirror": false },
+    { "file": "MANFA7A3", "frame": "A", "rotation": 7, "mirror": false },
+    { "file": "MANFA8A2", "frame": "A", "rotation": 8, "mirror": false },
+    { "file": "MANFB1", "frame": "B", "rotation": 1, "mirror": false },
+    { "file": "MANFB8B2", "frame": "B", "rotation": 2, "mirror": true },
+    { "file": "MANFB7B3", "frame": "B", "rotation": 3, "mirror": true },
+    { "file": "MANFB6B4", "frame": "B", "rotation": 4, "mirror": true },
+    { "file": "MANFB5", "frame": "B", "rotation": 5, "mirror": false },
+    { "file": "MANFB6B4", "frame": "B", "rotation": 6, "mirror": false },
+    { "file": "MANFB7B3", "frame": "B", "rotation": 7, "mirror": false },
+    { "file": "MANFB8B2", "frame": "B", "rotation": 8, "mirror": false }
+  ]
+}

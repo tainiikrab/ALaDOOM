@@ -1,0 +1,10 @@
+{
+  "prefix": "PUNG",
+  "name": "Fist",
+  "frames": [
+    { "file": "PUNGA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "PUNGB0", "frame": "B", "rotation": 0, "mirror": false },
+    { "file": "PUNGC0", "frame": "C", "rotation": 0, "mirror": false },
+    { "file": "PUNGD0", "frame": "D", "rotation": 0, "mirror": false }
+  ]
+}

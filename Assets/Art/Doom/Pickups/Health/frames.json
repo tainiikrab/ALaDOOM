@@ -1,0 +1,20 @@
+{
+  "prefix": "BON1",
+  "name": "Health",
+  "frames": [
+    { "file": "BON1A0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "BON2A0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "MEDIA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "SOULA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "STIMA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "BON1B0", "frame": "B", "rotation": 0, "mirror": false },
+    { "file": "BON2B0", "frame": "B", "rotation": 0, "mirror": false },
+    { "file": "SOULB0", "frame": "B", "rotation": 0, "mirror": false },
+    { "file": "BON1C0", "frame": "C", "rotation": 0, "mirror": false },
+    { "file": "BON2C0", "frame": "C", "rotation": 0, "mirror": false },
+    { "file": "SOULC0", "frame": "C", "rotation": 0, "mirror": false },
+    { "file": "BON1D0", "frame": "D", "rotation": 0, "mirror": false },
+    { "file": "BON2D0", "frame": "D", "rotation": 0, "mirror": false },
+    { "file": "SOULD0", "frame": "D", "rotation": 0, "mirror": false }
+  ]
+}

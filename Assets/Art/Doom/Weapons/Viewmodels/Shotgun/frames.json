@@ -1,0 +1,12 @@
+{
+  "prefix": "SHTF",
+  "name": "Shotgun",
+  "frames": [
+    { "file": "SHTFA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "SHTGA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "SHTFB0", "frame": "B", "rotation": 0, "mirror": false },
+    { "file": "SHTGB0", "frame": "B", "rotation": 0, "mirror": false },
+    { "file": "SHTGC0", "frame": "C", "rotation": 0, "mirror": false },
+    { "file": "SHTGD0", "frame": "D", "rotation": 0, "mirror": false }
+  ]
+}

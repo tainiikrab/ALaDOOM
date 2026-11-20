@@ -1,0 +1,22 @@
+{
+  "prefix": "PINS",
+  "name": "Powerups",
+  "frames": [
+    { "file": "PINSA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "PINVA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "PMAPA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "PSTRA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "PVISA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "SUITA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "PINSB0", "frame": "B", "rotation": 0, "mirror": false },
+    { "file": "PINVB0", "frame": "B", "rotation": 0, "mirror": false },
+    { "file": "PMAPB0", "frame": "B", "rotation": 0, "mirror": false },
+    { "file": "PVISB0", "frame": "B", "rotation": 0, "mirror": false },
+    { "file": "PINSC0", "frame": "C", "rotation": 0, "mirror": false },
+    { "file": "PINVC0", "frame": "C", "rotation": 0, "mirror": false },
+    { "file": "PMAPC0", "frame": "C", "rotation": 0, "mirror": false },
+    { "file": "PINSD0", "frame": "D", "rotation": 0, "mirror": false },
+    { "file": "PINVD0", "frame": "D", "rotation": 0, "mirror": false },
+    { "file": "PMAPD0", "frame": "D", "rotation": 0, "mirror": false }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "prefix": "PISF",
+  "name": "Pistol",
+  "frames": [
+    { "file": "PISFA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "PISGA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "PISGB0", "frame": "B", "rotation": 0, "mirror": false },
+    { "file": "PISGC0", "frame": "C", "rotation": 0, "mirror": false },
+    { "file": "PISGD0", "frame": "D", "rotation": 0, "mirror": false },
+    { "file": "PISGE0", "frame": "E", "rotation": 0, "mirror": false }
+  ]
+}

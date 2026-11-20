@@ -1,0 +1,18 @@
+{
+  "prefix": "BKEY",
+  "name": "Keys",
+  "frames": [
+    { "file": "BKEYA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "BSKUA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "RKEYA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "RSKUA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "YKEYA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "YSKUA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "BKEYB0", "frame": "B", "rotation": 0, "mirror": false },
+    { "file": "BSKUB0", "frame": "B", "rotation": 0, "mirror": false },
+    { "file": "RKEYB0", "frame": "B", "rotation": 0, "mirror": false },
+    { "file": "RSKUB0", "frame": "B", "rotation": 0, "mirror": false },
+    { "file": "YKEYB0", "frame": "B", "rotation": 0, "mirror": false },
+    { "file": "YSKUB0", "frame": "B", "rotation": 0, "mirror": false }
+  ]
+}

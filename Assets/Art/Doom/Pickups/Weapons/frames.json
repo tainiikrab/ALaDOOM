@@ -1,0 +1,13 @@
+{
+  "prefix": "BFUG",
+  "name": "Weapons",
+  "frames": [
+    { "file": "BFUGA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "BPAKA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "CSAWA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "LAUNA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "MGUNA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "PLASA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "SHOTA0", "frame": "A", "rotation": 0, "mirror": false }
+  ]
+}

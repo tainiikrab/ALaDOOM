@@ -1,0 +1,10 @@
+{
+  "prefix": "SAWG",
+  "name": "Chainsaw",
+  "frames": [
+    { "file": "SAWGA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "SAWGB0", "frame": "B", "rotation": 0, "mirror": false },
+    { "file": "SAWGC0", "frame": "C", "rotation": 0, "mirror": false },
+    { "file": "SAWGD0", "frame": "D", "rotation": 0, "mirror": false }
+  ]
+}

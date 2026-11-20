@@ -1,0 +1,10 @@
+{
+  "prefix": "ARM1",
+  "name": "Armor",
+  "frames": [
+    { "file": "ARM1A0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "ARM2A0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "ARM1B0", "frame": "B", "rotation": 0, "mirror": false },
+    { "file": "ARM2B0", "frame": "B", "rotation": 0, "mirror": false }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "prefix": "MISF",
+  "name": "RocketLauncher",
+  "frames": [
+    { "file": "MISFA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "MISGA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "MISFB0", "frame": "B", "rotation": 0, "mirror": false },
+    { "file": "MISGB0", "frame": "B", "rotation": 0, "mirror": false },
+    { "file": "MISFC0", "frame": "C", "rotation": 0, "mirror": false },
+    { "file": "MISFD0", "frame": "D", "rotation": 0, "mirror": false }
+  ]
+}

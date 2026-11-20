@@ -1,0 +1,10 @@
+{
+  "prefix": "CHGF",
+  "name": "Chaingun",
+  "frames": [
+    { "file": "CHGFA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "CHGGA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "CHGFB0", "frame": "B", "rotation": 0, "mirror": false },
+    { "file": "CHGGB0", "frame": "B", "rotation": 0, "mirror": false }
+  ]
+}

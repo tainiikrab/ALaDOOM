@@ -1,0 +1,11 @@
+{
+  "prefix": "BFGF",
+  "name": "BFG",
+  "frames": [
+    { "file": "BFGFA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "BFGGA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "BFGFB0", "frame": "B", "rotation": 0, "mirror": false },
+    { "file": "BFGGB0", "frame": "B", "rotation": 0, "mirror": false },
+    { "file": "BFGGC0", "frame": "C", "rotation": 0, "mirror": false }
+  ]
+}

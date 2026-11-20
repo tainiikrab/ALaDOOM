@@ -1,0 +1,14 @@
+{
+  "prefix": "AMMO",
+  "name": "Ammo",
+  "frames": [
+    { "file": "AMMOA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "BROKA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "CELLA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "CELPA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "CLIPA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "ROCKA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "SBOXA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "SHELA0", "frame": "A", "rotation": 0, "mirror": false }
+  ]
+}

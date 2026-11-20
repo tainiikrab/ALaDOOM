@@ -1,0 +1,10 @@
+{
+  "prefix": "PLSF",
+  "name": "PlasmaRifle",
+  "frames": [
+    { "file": "PLSFA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "PLSGA0", "frame": "A", "rotation": 0, "mirror": false },
+    { "file": "PLSFB0", "frame": "B", "rotation": 0, "mirror": false },
+    { "file": "PLSGB0", "frame": "B", "rotation": 0, "mirror": false }
+  ]
+}
