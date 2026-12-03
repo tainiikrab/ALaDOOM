@@ -1,37 +1,35 @@
+using System;
+using UnityEngine;
+using UnityEngine.InputSystem;
+using VContainer.Unity;
+
 namespace ALaDoom.Input
 {
-    using System;
-    using UnityEngine;
-    using UnityEngine.InputSystem;
-    using VContainer.Unity;
-
-    public sealed class PlayerInputManager : IStartable, IDisposable, IInputManager
+public sealed class PlayerInputManager : IStartable, IDisposable, IInputManager
     {
-        private InputAction _move;
-        private InputAction _toggleCursor;
+        private readonly InputSystem_Actions _actions = new();
 
         public event Action ToggleCursorPressedEvent;
 
-        public Vector2 Move => _move?.ReadValue<Vector2>() ?? Vector2.zero;
+        public Vector2 Move => _actions.Player.Move.ReadValue<Vector2>();
+
+        public bool IsSprintPressed => _actions.Player.Sprint.IsPressed();
+
+        public bool WasJumpPressedThisFrame => _actions.Player.Jump.WasPressedThisFrame();
+
+        public bool WasInteractPressedThisFrame => _actions.Player.Interact.WasPressedThisFrame();
 
         public void Start()
         {
-            InputActionAsset actions = InputSystem.actions;
-            if (actions == null)
-                throw new InvalidOperationException("Project-wide Input Actions are not assigned.");
-
-            _move = actions.FindAction("Player/Move", throwIfNotFound: true);
-            _toggleCursor = actions.FindAction("Player/ToggleCursor", throwIfNotFound: true);
-            _toggleCursor.performed += OnToggleCursorPressed;
+            _actions.Player.Enable();
+            _actions.Player.ToggleCursor.performed += OnToggleCursorPressed;
         }
 
         public void Dispose()
         {
-            if (_toggleCursor != null)
-                _toggleCursor.performed -= OnToggleCursorPressed;
-
-            _toggleCursor = null;
-            _move = null;
+            _actions.Player.ToggleCursor.performed -= OnToggleCursorPressed;
+            _actions.Player.Disable();
+            _actions.Dispose();
         }
 
         private void OnToggleCursorPressed(InputAction.CallbackContext _)
@@ -44,5 +42,8 @@ namespace ALaDoom.Input
     {
         event Action ToggleCursorPressedEvent;
         Vector2 Move { get; }
+        bool IsSprintPressed { get; }
+        bool WasJumpPressedThisFrame { get; }
+        bool WasInteractPressedThisFrame { get; }
     }
 }

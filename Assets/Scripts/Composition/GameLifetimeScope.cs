@@ -1,27 +1,24 @@
+using ALaDoom.HUD;
+using ALaDoom.Input;
+using ALaDoom.Items;
+using UnityEngine;
+using VContainer;
+using VContainer.Unity;
+
 namespace ALaDoom.Composition
 {
-    using UnityEngine;
-    using VContainer;
-    using VContainer.Unity;
-    using ALaDoom.Input;
-    using ALaDoom.Locomotion;
-
-    public class GameLifetimeScope : LifetimeScope
+public class GameLifetimeScope : LifetimeScope
     {
-        [SerializeField] private CharacterController _playerController;
-        [SerializeField] private Transform _cameraTransform;
+        [SerializeField] private Player.Player _player;
+        [SerializeField] private WeaponBobUI _weaponBob;
 
         protected override void Configure(IContainerBuilder builder)
         {
-            builder.Register<IInputManager>(resolver => resolver.Resolve<PlayerInputManager>(), Lifetime.Singleton);
+            builder.Register<Inventory>(Lifetime.Singleton).As<IInventory>();
             builder.RegisterEntryPoint<PlayerInputManager>();
             builder.RegisterEntryPoint<CursorVisibilityController>().WithParameter(true);
-
-            builder.RegisterInstance(_playerController);
-            builder.RegisterInstance(_cameraTransform);
-
-            builder.Register<ILocomotionInput, PlayerLocomotionInput>(Lifetime.Singleton);
-            builder.RegisterEntryPoint<CharacterLocomotion>().WithParameter(5f);
+            builder.RegisterComponent(_player);
+            builder.RegisterComponent(_weaponBob);
         }
     }
-}
+} 
