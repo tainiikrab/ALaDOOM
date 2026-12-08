@@ -30,7 +30,7 @@ Material:
     m_Ints: []
     m_Floats:
     - _Exposure: 1
-    - _HorizonPitch: 0.401
+    - _HorizonPitch: 0.472
     - _HorizonV: 0.109375
     - _HorizontalRepeat: 4
     - _PitchScale: 1
@@ -38,7 +38,7 @@ Material:
     - _Rotation: 0
     - _VerticalArc: 1.5707964
     m_Colors:
-    - _BelowHorizonColor: {r: 0.050980397, g: 0.054901965, b: 0.054901965, a: 1}
+    - _BelowHorizonColor: {r: 0.08, g: 0.08, b: 0.09, a: 1}
     - _Tint: {r: 0.5, g: 0.5, b: 0.5, a: 0.5}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
