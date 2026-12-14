@@ -12,3 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3f8c1a2b4d5e6f708192a3b4c5d6e7f8, type: 3}
   m_Name: BlueKey
   m_EditorClassIdentifier: Assembly-CSharp::ALaDoom.Items.ItemDefinition
+  _pickupSound: {fileID: 11400000, guid: 209c5a9bdec74a62b4a9f83e2a80298b, type: 2}
