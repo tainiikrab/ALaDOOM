@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37ea8384ad734ce695c7d9480a9f73f5, type: 3}
+  m_Name: Shotgun
+  m_EditorClassIdentifier: Assembly-CSharp::ALaDoom.Weapons.WeaponDefinition
+  _slot: 3
+  _slotOrder: 0
+  _autoSelectPriority: 3
+  _ammo: {fileID: 11400000, guid: ea7670060f3445bd90919e383cc7336c, type: 2}
+  _ammoPerShot: 1
+  _shot: {fileID: 11400000, guid: 7664f3bb4584405bb7b146d585212e87, type: 2}
+  _fireSound: {fileID: 11400000, guid: 3296d219722216c429c1f3d90e32fc6c, type: 2}
+  _fireSoundOnlyOnHit: 0
+  _pickupSound: {fileID: 11400000, guid: 6f26f54b28e7402999d248805b7041e7, type: 2}
+  _readySprite: {fileID: 21300000, guid: a474e0574b98af7488ce36a1168f964b, type: 3}
+  _fireFrames:
+  - _sprite: {fileID: 21300000, guid: a474e0574b98af7488ce36a1168f964b, type: 3}
+    _tics: 3
+    _fires: 0
+    _checksRefire: 0
+  - _sprite: {fileID: 21300000, guid: a474e0574b98af7488ce36a1168f964b, type: 3}
+    _tics: 7
+    _fires: 1
+    _checksRefire: 0
+  - _sprite: {fileID: 21300000, guid: d6a29eca9e50bda40aa8c0112096a6b6, type: 3}
+    _tics: 5
+    _fires: 0
+    _checksRefire: 0
+  - _sprite: {fileID: 21300000, guid: 8dac015e35a5e8c42925f8fb12d8bd5c, type: 3}
+    _tics: 5
+    _fires: 0
+    _checksRefire: 0
+  - _sprite: {fileID: 21300000, guid: 57e63d13ae444724987f73a07031f5a8, type: 3}
+    _tics: 4
+    _fires: 0
+    _checksRefire: 0
+  - _sprite: {fileID: 21300000, guid: 8dac015e35a5e8c42925f8fb12d8bd5c, type: 3}
+    _tics: 5
+    _fires: 0
+    _checksRefire: 0
+  - _sprite: {fileID: 21300000, guid: d6a29eca9e50bda40aa8c0112096a6b6, type: 3}
+    _tics: 5
+    _fires: 0
+    _checksRefire: 0
+  - _sprite: {fileID: 21300000, guid: a474e0574b98af7488ce36a1168f964b, type: 3}
+    _tics: 3
+    _fires: 0
+    _checksRefire: 0
+  - _sprite: {fileID: 21300000, guid: a474e0574b98af7488ce36a1168f964b, type: 3}
+    _tics: 7
+    _fires: 0
+    _checksRefire: 1
+  _flashFrames:
+  - _sprite: {fileID: 21300000, guid: 56c8240785f95b543b00ca17ce05dbc1, type: 3}
+    _tics: 4
+  - _sprite: {fileID: 21300000, guid: d0c6ab92584ca754083d7180c012d5fc, type: 3}
+    _tics: 3
