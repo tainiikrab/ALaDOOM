@@ -1,6 +1,8 @@
+using ALaDoom.Combat;
+using ALaDoom.Effects;
 using ALaDoom.HUD;
 using ALaDoom.Input;
-using ALaDoom.Items;
+using ALaDoom.Weapons;
 using UnityEngine;
 using VContainer;
 using VContainer.Unity;
@@ -8,17 +10,24 @@ using VContainer.Unity;
 namespace ALaDoom.Composition
 {
 public class GameLifetimeScope : LifetimeScope
-    {
-        [SerializeField] private Player.Player _player;
-        [SerializeField] private WeaponBobUI _weaponBob;
+{
+    [SerializeField] private Player.Player _player;
+    [SerializeField] private WeaponBobUI _weaponBob;
+    [SerializeField] private WeaponViewmodelUI _weaponViewmodel;
+    [SerializeField] private AmmoHudUI _ammoHud;
+    [SerializeField] private ImpactEffectSettings _impactEffects = new();
 
-        protected override void Configure(IContainerBuilder builder)
-        {
-            builder.Register<Inventory>(Lifetime.Singleton).As<IInventory>();
-            builder.RegisterEntryPoint<PlayerInputManager>();
-            builder.RegisterEntryPoint<CursorVisibilityController>().WithParameter(true);
-            builder.RegisterComponent(_player);
-            builder.RegisterComponent(_weaponBob);
-        }
+    protected override void Configure(IContainerBuilder builder)
+    {
+        builder.RegisterInstance(_player.Arsenal).As<IArsenal>();
+        builder.Register<PooledImpactEffects>(Lifetime.Singleton).As<IImpactEffects>().WithParameter(_impactEffects);
+        builder.RegisterEntryPoint<PlayerInputManager>().As<IInputManager>();
+        // builder.RegisterEntryPoint<CursorVisibilityController>().WithParameter(true);
+        builder.RegisterComponentInHierarchy<CursorVisibilityController>();
+        builder.RegisterComponent(_player);
+        builder.RegisterComponent(_weaponBob);
+        builder.RegisterComponent(_weaponViewmodel).As<IWeaponViewmodel>();
+        builder.RegisterComponent(_ammoHud);
     }
-} 
+}
+}
