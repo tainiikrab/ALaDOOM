@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 namespace ALaDoom.World
@@ -7,12 +8,12 @@ public sealed class DoorRaiseAnimator : MonoBehaviour
     [SerializeField, Min(0f)] private float _raiseHeight;
     [SerializeField, Min(0.01f)] private float _speed = 8f;
     [SerializeField] private Renderer _renderer;
+    private float _doorBottomAtClosed;
+    private float _height;
 
     private LockedDoor _lockedDoor;
-    private bool _opening;
     private float _moved;
-    private float _height;
-    private float _doorBottomAtClosed;
+    private bool _opening;
 
     private void Awake()
     {
@@ -31,12 +32,6 @@ public sealed class DoorRaiseAnimator : MonoBehaviour
         enabled = false;
     }
 
-    public void Toggle()
-    {
-        _opening = !_opening;
-        enabled = true;
-    }
-
     private void Update()
     {
         float next = Mathf.MoveTowards(_moved, _opening ? _height : 0f, _speed * Time.deltaTime);
@@ -50,6 +45,7 @@ public sealed class DoorRaiseAnimator : MonoBehaviour
             {
                 next = minMoved;
                 _opening = true;
+                BlockedEvent?.Invoke();
             }
         }
 
@@ -58,6 +54,27 @@ public sealed class DoorRaiseAnimator : MonoBehaviour
 
         if (Mathf.Approximately(_moved, _opening ? _height : 0f))
             enabled = false;
+    }
+
+    public event Action OpeningStartedEvent;
+
+    public event Action ClosingStartedEvent;
+
+    public event Action BlockedEvent;
+
+    public void Toggle()
+    {
+        bool wasMoving = enabled;
+        _opening = !_opening;
+        enabled = true;
+
+        if (wasMoving)
+            return;
+
+        if (_opening)
+            OpeningStartedEvent?.Invoke();
+        else
+            ClosingStartedEvent?.Invoke();
     }
 }
 }

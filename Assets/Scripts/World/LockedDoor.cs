@@ -16,19 +16,17 @@ public sealed class LockedDoor : MonoBehaviour, IInteractableWithInventory
 
     private bool _unlocked;
 
-    public void Interact(IInventory inventory)
+    public bool Interact(IInventory inventory)
     {
-        if (_raiseAnimator == null || inventory == null)
-            return;
-
         if (_requiredKey != null && !_unlocked)
         {
             if (!inventory.Has(_requiredKey))
-                return;
+                return false;
             _unlocked = true;
         }
 
         _raiseAnimator.Toggle();
+        return true;
     }
 
     public bool TryGetMinimumDoorBottomWorldY(out float minBottomY)

@@ -2,7 +2,7 @@ using UnityEngine;
 
 namespace ALaDoom.Locomotion
 {
-internal sealed class BobEnvelope
+public sealed class BobEnvelope
 {
     private const float StartSpeed = 0.35f;
     private const float StopSpeed = 0.12f;
