@@ -12,23 +12,17 @@ public sealed class WeaponBobUI : MonoBehaviour
 
     [SerializeField] private CharacterController _controller;
     [SerializeField] private RectTransform _sprite;
-    [SerializeField] private float _maxBobPixels = 16f * (1080f / 200f);
+    [SerializeField] private float _maxBobPixels = 16f;
     [SerializeField] private float _bobCycleDuration = 2.13f;
 
     private readonly BobEnvelope _envelope = new();
-
-    private IInputManager _input;
-    private Vector2 _restPosition;
-    private float _phaseRadians;
     private float _airTime;
 
-    private float AngularSpeed => Mathf.PI * 2f / _bobCycleDuration;
+    private IInputManager _input;
+    private float _phaseRadians;
+    private Vector2 _restPosition;
 
-    [Inject]
-    public void Construct(IInputManager input)
-    {
-        _input = input;
-    }
+    private float AngularSpeed => Mathf.PI * 2f / _bobCycleDuration;
 
     private void Awake()
     {
@@ -54,6 +48,12 @@ public sealed class WeaponBobUI : MonoBehaviour
         float y = amplitude * Mathf.Sin(_phaseRadians % Mathf.PI);
 
         _sprite.anchoredPosition = new Vector2(_restPosition.x + x, _restPosition.y - y);
+    }
+
+    [Inject]
+    public void Construct(IInputManager input)
+    {
+        _input = input;
     }
 }
 }
