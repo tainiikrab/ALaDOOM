@@ -10,8 +10,11 @@ using VContainer;
 
 namespace ALaDoom.Player
 {
-public sealed class Player : MonoBehaviour, IInventoryOwner, IArsenalOwner
+public sealed class Player : MonoBehaviour, IInventoryOwner, IArsenalOwner, IDamageable
 {
+    [Header("Health"), SerializeField, Min(1)] private int _maxHealth = 100;
+    [SerializeField] private ImpactKind _impactKind = ImpactKind.Blood;
+
     [SerializeField] private CharacterController _controller;
     [SerializeField] private Transform _cameraTransform;
     [SerializeField] private Transform _cameraBobPivot;
@@ -73,6 +76,15 @@ public sealed class Player : MonoBehaviour, IInventoryOwner, IArsenalOwner
         _soundEffects?.Dispose();
     }
 
+    public Health Health { get; private set; }
+
+    public ImpactKind ImpactKind => _impactKind;
+
+    public void ApplyDamage(in DamageInfo info)
+    {
+        Health.ApplyDamage(info);
+    }
+
     public IArsenal Arsenal => _arsenal;
 
     public IInventory Inventory => _inventory;
@@ -84,6 +96,7 @@ public sealed class Player : MonoBehaviour, IInventoryOwner, IArsenalOwner
         IWeaponViewmodel weaponViewmodel)
     {
         _input = input;
+        Health = new Health(_maxHealth);
         _arsenal.Initialize();
 
         var locomotionInput = new PlayerLocomotionInput(input, _cameraTransform);

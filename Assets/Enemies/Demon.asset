@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0f21e65dff70cd459577267081e9d9d, type: 3}
+  m_Name: Demon
+  m_EditorClassIdentifier: Assembly-CSharp::ALaDoom.Enemies.EnemyDefinition
+  _health: 1
+  _painChance: 180
+  _moveSettings:
+    _moveSpeed: 7
+    _sprintMultiplier: 1.75
+    _acceleration: 50
+    _groundFriction: 3.5
+    _airAcceleration: 0
+    _stopSpeed: 0.2
+    _maxStepHeight: 0.75
+    _viewHeightSmooth: 16
+  _jumpSettings:
+    _jumpHeight: 1.2
+    _coyoteTime: 0.12
+    _jumpBufferTime: 0.12
+    _fallGravityMultiplier: 1.6
+    _maxFallSpeed: 30
+  _sightRange: 40
+  _attackRange: 2
+  _attackCooldown: 0.6
+  _stopDistance: 1
+  _strafeWhileReloading: 0
+  _shot: {fileID: 11400000, guid: 25db6646180e2f5479edc3aab14d360e, type: 2}
+  _shotMask:
+    serializedVersion: 2
+    m_Bits: 51
+  _idleFrames:
+  - _sprite: {fileID: 21300000, guid: bb197800427a8204fb1e14fcf2f54018, type: 3}
+    _tics: 8
+    _attacks: 0
+  _walkFrames:
+  - _sprite: {fileID: 21300000, guid: bb197800427a8204fb1e14fcf2f54018, type: 3}
+    _tics: 4
+    _attacks: 0
+  - _sprite: {fileID: 21300000, guid: 0e9fddbc5d5062941a9d252c7f4d9759, type: 3}
+    _tics: 4
+    _attacks: 0
+  - _sprite: {fileID: 21300000, guid: 7537fc1fc65e2b7458c555a85292da10, type: 3}
+    _tics: 4
+    _attacks: 0
+  - _sprite: {fileID: 21300000, guid: bde39fad69a170d43b4bdc5af659b49d, type: 3}
+    _tics: 4
+    _attacks: 0
+  _attackFrames:
+  - _sprite: {fileID: 21300000, guid: ccb6d82fb76ff484b8abebbd3f72bbe8, type: 3}
+    _tics: 8
+    _attacks: 0
+  - _sprite: {fileID: 21300000, guid: f0285397e20746b478156280a2c54ed4, type: 3}
+    _tics: 8
+    _attacks: 1
+  - _sprite: {fileID: 21300000, guid: 469a4f143c6383e4793aad8ad301167a, type: 3}
+    _tics: 8
+    _attacks: 0
+  _painFrames:
+  - _sprite: {fileID: 21300000, guid: 020643d9913575145a4b378312ace400, type: 3}
+    _tics: 3
+    _attacks: 0
+  _deathFrames:
+  - _sprite: {fileID: 21300000, guid: 85d0f088898870e409ae5b00574aa542, type: 3}
+    _tics: 5
+    _attacks: 0
+  - _sprite: {fileID: 21300000, guid: 89698e0e95a53c84cafb46cc5ab5a91f, type: 3}
+    _tics: 5
+    _attacks: 0
+  - _sprite: {fileID: 21300000, guid: 6d3cbf953e4a9924fab5c06fe923f397, type: 3}
+    _tics: 5
+    _attacks: 0
+  - _sprite: {fileID: 21300000, guid: 63e74b22f633a7546aa25c55840ba94e, type: 3}
+    _tics: 5
+    _attacks: 0
+  - _sprite: {fileID: 21300000, guid: 910ad1f724e620c4d905b957c6625206, type: 3}
+    _tics: 5
+    _attacks: 0
+  - _sprite: {fileID: 21300000, guid: aeb0603e1195c9040a98e428b3b6ba64, type: 3}
+    _tics: 5
+    _attacks: 0
+  _seeSound: {fileID: 11400000, guid: 7fe63bf72c1ef1a40b55e451d1d3b6a5, type: 2}
+  _attackSound: {fileID: 11400000, guid: d6e3e0df301f38949afa4f05dea08f27, type: 2}
+  _painSound: {fileID: 11400000, guid: c2146f1ab8e0cd748b41ba8a382ada26, type: 2}
+  _deathSound: {fileID: 11400000, guid: 019faf2aa4c3b614c89840453ed3bfac, type: 2}

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: baac5528db744b4fa3a7be4096f60f09, type: 3}
+  m_Name: DemonShot
+  m_EditorClassIdentifier: Assembly-CSharp::ALaDoom.Weapons.HitscanShotPattern
+  _pellets: 1
+  _horizontalSpread: 0
+  _verticalSpread: 0
+  _firstShotAccurate: 0
+  _range: 2
+  _damageBase: 4
+  _damageMinMultiplier: 1
+  _damageMaxMultiplier: 10
