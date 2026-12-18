@@ -1,4 +1,5 @@
 using System;
+using ALaDoom.Combat;
 using UnityEngine;
 using Random = UnityEngine.Random;
 
@@ -22,18 +23,20 @@ public sealed class EnemyAI
     private readonly Transform _self;
     private readonly RaycastHit[] _sightHits = new RaycastHit[8];
     private readonly Transform _target;
+    private readonly Health _targetHealth;
 
     private float _nextAttackTime;
     private float _strafeSign;
     private float _strafeUntil;
 
     public EnemyAI(EnemyDefinition definition, Transform self, Transform muzzle, Transform target,
-        EnemyLocomotionInput locomotionInput)
+        Health targetHealth, EnemyLocomotionInput locomotionInput)
     {
         _definition = definition;
         _self = self;
         _muzzle = muzzle;
         _target = target;
+        _targetHealth = targetHealth;
         _locomotionInput = locomotionInput;
         State = EnemyState.Idle;
     }
@@ -50,6 +53,14 @@ public sealed class EnemyAI
 
     public void Tick(bool frameSequenceFinished)
     {
+        if (_targetHealth.IsDead)
+        {
+            if (State is EnemyState.Chase or EnemyState.Attack)
+                SetState(EnemyState.Idle);
+
+            return;
+        }
+
         Vector3 toTarget = _target.position - _self.position;
         toTarget.y = 0f;
         _locomotionInput.PlanarLookDirection = toTarget;

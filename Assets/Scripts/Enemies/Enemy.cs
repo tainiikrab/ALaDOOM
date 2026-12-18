@@ -76,7 +76,7 @@ public sealed class Enemy : MonoBehaviour, IDamageable
         _frameSequencer = new EnemyFrameSequencer(_renderer);
         _frameSequencer.AttackFrameReached += OnAttackFrameReached;
 
-        _ai = new EnemyAI(_definition, transform, _muzzle, _target, _locomotionInput);
+        _ai = new EnemyAI(_definition, transform, _muzzle, _target, player.Health, _locomotionInput);
         _ai.AlertedEvent += () => AlertedEvent?.Invoke();
         _ai.AttackStartedEvent += OnAttackStarted;
         _ai.PainEvent += () => PainEvent?.Invoke();

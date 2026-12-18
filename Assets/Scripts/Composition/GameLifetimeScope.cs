@@ -15,6 +15,9 @@ public class GameLifetimeScope : LifetimeScope
     [SerializeField] private WeaponBobUI _weaponBob;
     [SerializeField] private WeaponViewmodelUI _weaponViewmodel;
     [SerializeField] private AmmoHudUI _ammoHud;
+    [SerializeField] private FaceAnimatorUI _face;
+    [SerializeField] private HealthHudUI _healthHud;
+    [SerializeField] private GameOverUI _gameOver;
     [SerializeField] private ImpactEffectSettings _impactEffects = new();
 
     protected override void Configure(IContainerBuilder builder)
@@ -28,6 +31,9 @@ public class GameLifetimeScope : LifetimeScope
         builder.RegisterComponent(_weaponBob);
         builder.RegisterComponent(_weaponViewmodel).As<IWeaponViewmodel>();
         builder.RegisterComponent(_ammoHud);
+        builder.RegisterComponent(_face);
+        builder.RegisterComponent(_healthHud);
+        builder.RegisterComponent(_gameOver);
     }
 }
 }
