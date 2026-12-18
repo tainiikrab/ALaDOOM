@@ -34,6 +34,7 @@ public sealed class FaceAnimatorUI : MonoBehaviour
     private void Start()
     {
         _health.DamagedEvent += OnDamaged;
+        _health.HealedEvent += OnHealed;
         _health.DiedEvent += OnDied;
         ShowRandomLook();
     }
@@ -59,6 +60,7 @@ public sealed class FaceAnimatorUI : MonoBehaviour
             return;
 
         _health.DamagedEvent -= OnDamaged;
+        _health.HealedEvent -= OnHealed;
         _health.DiedEvent -= OnDied;
     }
 
@@ -76,6 +78,16 @@ public sealed class FaceAnimatorUI : MonoBehaviour
         _showingOuch = true;
         _timer = 0f;
         _image.sprite = _ouchFaces[CurrentTier()];
+    }
+
+    private void OnHealed()
+    {
+        if (_dead)
+            return;
+
+        _showingOuch = false;
+        _timer = 0f;
+        ShowRandomLook();
     }
 
     private void OnDied()

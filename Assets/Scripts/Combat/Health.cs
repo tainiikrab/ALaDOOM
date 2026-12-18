@@ -5,10 +5,10 @@ namespace ALaDoom.Combat
 {
 public sealed class Health
 {
-    public Health(int max)
+    public Health(int max, int current = -1)
     {
         Max = max;
-        Current = max;
+        Current = current < 0 ? max : current;
     }
 
     public int Current { get; private set; }
@@ -20,6 +20,20 @@ public sealed class Health
     public event Action<DamageInfo> DamagedEvent;
 
     public event Action DiedEvent;
+
+    public event Action HealedEvent;
+
+    public bool Heal(int amount)
+    {
+        if (amount <= 0)
+            throw new ArgumentOutOfRangeException(nameof(amount));
+        if (IsDead || Current == Max)
+            return false;
+
+        Current = Math.Min(Max, Current + amount);
+        HealedEvent?.Invoke();
+        return true;
+    }
 
     public void ApplyDamage(in DamageInfo info)
     {

@@ -10,9 +10,10 @@ using VContainer;
 
 namespace ALaDoom.Player
 {
-public sealed class Player : MonoBehaviour, IInventoryOwner, IArsenalOwner, IDamageable
+public sealed class Player : MonoBehaviour, IInventoryOwner, IArsenalOwner, IDamageable, IHealable
 {
     [Header("Health"), SerializeField, Min(1)] private int _maxHealth = 100;
+    [SerializeField] private int _startHealth = 100;
     [SerializeField] private ImpactKind _impactKind = ImpactKind.Blood;
 
     [SerializeField] private CharacterController _controller;
@@ -20,13 +21,13 @@ public sealed class Player : MonoBehaviour, IInventoryOwner, IArsenalOwner, IDam
     [SerializeField] private Transform _cameraBobPivot;
 
     [Header("Move"), SerializeField]
-     private MoveSettings _moveSettings = new();
+    private MoveSettings _moveSettings = new();
 
     [Header("Jump"), SerializeField]
-     private JumpSettings _jumpSettings = new();
+    private JumpSettings _jumpSettings = new();
 
     [Header("Interact"), SerializeField]
-     private float _interactDistance = 3f;
+    private float _interactDistance = 3f;
     [SerializeField] private LayerMask _interactMask = ~0;
 
     [Header("Weapons"), SerializeField]
@@ -50,6 +51,8 @@ public sealed class Player : MonoBehaviour, IInventoryOwner, IArsenalOwner, IDam
     private CharacterLocomotion _locomotion;
     private PlayerSoundEffects _soundEffects;
     private WeaponHandler _weaponHandler;
+
+    public Health Health { get; private set; }
 
     private void Start()
     {
@@ -76,7 +79,7 @@ public sealed class Player : MonoBehaviour, IInventoryOwner, IArsenalOwner, IDam
         _soundEffects?.Dispose();
     }
 
-    public Health Health { get; private set; }
+    public IArsenal Arsenal => _arsenal;
 
     public ImpactKind ImpactKind => _impactKind;
 
@@ -85,7 +88,14 @@ public sealed class Player : MonoBehaviour, IInventoryOwner, IArsenalOwner, IDam
         Health.ApplyDamage(info);
     }
 
-    public IArsenal Arsenal => _arsenal;
+    public bool TryHeal(int amount, SoundDefinition pickupSound)
+    {
+        if (!Health.Heal(amount))
+            return false;
+
+        _arsenal.NotifyPickedUp(pickupSound);
+        return true;
+    }
 
     public IInventory Inventory => _inventory;
 
@@ -96,7 +106,7 @@ public sealed class Player : MonoBehaviour, IInventoryOwner, IArsenalOwner, IDam
         IWeaponViewmodel weaponViewmodel)
     {
         _input = input;
-        Health = new Health(_maxHealth);
+        Health = new Health(_maxHealth, _startHealth);
         _arsenal.Initialize();
 
         var locomotionInput = new PlayerLocomotionInput(input, _cameraTransform);

@@ -14,13 +14,17 @@ public sealed class HealthHudUI : MonoBehaviour
     private void Start()
     {
         _health.DamagedEvent += OnDamaged;
+        _health.HealedEvent += Refresh;
         Refresh();
     }
 
     private void OnDestroy()
     {
         if (_health != null)
+        {
             _health.DamagedEvent -= OnDamaged;
+            _health.HealedEvent -= Refresh;
+        }
     }
 
     [Inject]
