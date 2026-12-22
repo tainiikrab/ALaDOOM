@@ -17,6 +17,6 @@ MonoBehaviour:
   _verticalSpread: 0
   _firstShotAccurate: 0
   _range: 64
-  _damageBase: 5
+  _damageBase: 3
   _damageMinMultiplier: 1
-  _damageMaxMultiplier: 3
+  _damageMaxMultiplier: 1

@@ -30,7 +30,7 @@ AudioMixerGroupController:
   m_Effects:
   - {fileID: 6004091179081497954}
   m_UserColorIndex: 0
-  m_Mute: 1
+  m_Mute: 0
   m_Solo: 0
   m_BypassEffects: 0
 --- !u!243 &-2262450122429724840
@@ -123,7 +123,7 @@ AudioMixerSnapshotController:
   m_AudioMixer: {fileID: 24100000}
   m_SnapshotID: f3113e73506db8945b600ff314fda7ab
   m_FloatValues:
-    6a03b3053d5684a48804a6596e00cf6d: -0.18620056
+    6a03b3053d5684a48804a6596e00cf6d: -9.732187
   m_TransitionOverrides: {}
 --- !u!244 &1043766773292391043
 AudioMixerEffectController:

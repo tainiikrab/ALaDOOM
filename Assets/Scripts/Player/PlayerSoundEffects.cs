@@ -1,5 +1,6 @@
 using System;
 using ALaDoom.Audio;
+using ALaDoom.Combat;
 using ALaDoom.Interaction;
 using ALaDoom.Items;
 using ALaDoom.Locomotion;
@@ -15,6 +16,7 @@ namespace ALaDoom.Player
         private readonly IInventory _inventory;
         private readonly IArsenal _arsenal;
         private readonly WeaponHandler _weapons;
+        private readonly Health _health;
         private readonly PlayerSoundSettings _settings;
 
         public PlayerSoundEffects(
@@ -24,6 +26,7 @@ namespace ALaDoom.Player
             IInventory inventory,
             IArsenal arsenal,
             WeaponHandler weapons,
+            Health health,
             PlayerSoundSettings settings)
         {
             _source = source;
@@ -32,6 +35,7 @@ namespace ALaDoom.Player
             _inventory = inventory;
             _arsenal = arsenal;
             _weapons = weapons;
+            _health = health;
             _settings = settings;
         }
 
@@ -43,6 +47,7 @@ namespace ALaDoom.Player
             _inventory.ItemAddedEvent += OnItemAdded;
             _arsenal.PickedUpEvent += _source.Play;
             _weapons.FiredEvent += OnFired;
+            _health.DamagedEvent += OnDamaged;
         }
 
         public void Dispose()
@@ -53,6 +58,7 @@ namespace ALaDoom.Player
             _inventory.ItemAddedEvent -= OnItemAdded;
             _arsenal.PickedUpEvent -= _source.Play;
             _weapons.FiredEvent -= OnFired;
+            _health.DamagedEvent -= OnDamaged;
         }
 
         private void OnLanded(float impactSpeed)
@@ -80,6 +86,11 @@ namespace ALaDoom.Player
         {
             if (hit || !weapon.FireSoundOnlyOnHit)
                 _source.Play(weapon.FireSound);
+        }
+
+        private void OnDamaged(DamageInfo _)
+        {
+            _source.Play(_settings.Pain);
         }
     }
 }

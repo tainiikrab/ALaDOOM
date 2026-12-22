@@ -19,6 +19,9 @@ namespace ALaDoom.Player
         [SerializeField, Tooltip("Doom: DSOOF when \"use\" is refused, e.g. a locked door.")]
         private SoundDefinition _useDenied;
 
+        [SerializeField, Tooltip("Doom: DSPLPAIN when the player takes damage.")]
+        private SoundDefinition _pain;
+
         public SoundDefinition Land => _land;
 
         public float MinLandingSpeed => _minLandingSpeed;
@@ -26,5 +29,7 @@ namespace ALaDoom.Player
         public SoundDefinition UseFailed => _useFailed;
 
         public SoundDefinition UseDenied => _useDenied;
+
+        public SoundDefinition Pain => _pain;
     }
 }

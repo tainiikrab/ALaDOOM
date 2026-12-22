@@ -31,7 +31,7 @@ Material:
     m_Floats:
     - _Exposure: 1
     - _HorizonPitch: 0.472
-    - _HorizonV: 0.109375
+    - _HorizonV: 0.411
     - _HorizontalRepeat: 4
     - _PitchScale: 1
     - _ProjectionMode: 0

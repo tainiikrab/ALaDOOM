@@ -29,8 +29,8 @@ MonoBehaviour:
     _jumpBufferTime: 0.12
     _fallGravityMultiplier: 1.6
     _maxFallSpeed: 30
-  _sightRange: 20
-  _attackRange: 8
+  _sightRange: 40
+  _attackRange: 25
   _attackCooldown: 1.2
   _stopDistance: 8
   _strafeWhileReloading: 1

@@ -8,8 +8,7 @@ public sealed class DoorSoundEmitter : MonoBehaviour
 {
     [SerializeField] private SoundDefinition _open;
     [SerializeField] private SoundDefinition _close;
-    [SerializeField]
-    private SoundSource _source;
+    [SerializeField] private SoundSource _source;
 
     private DoorRaiseAnimator _door;
 

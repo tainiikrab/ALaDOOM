@@ -4,7 +4,6 @@ using UnityEngine;
 
 namespace ALaDoom.Enemies
 {
-/// <summary>Plays a Doom-tics frame sequence on a SpriteRenderer. Idle/Chase loop; the rest hold their last frame.</summary>
 public sealed class EnemyFrameSequencer
 {
     private readonly SpriteRenderer _renderer;

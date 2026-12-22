@@ -153,3 +153,13 @@ out/
 .idea/**/dataSources.local.xml
 .idea/httpRequests
 http-client.private.env.json
+Assets/Editor
+Tools
+
+Assets/Scripts/Editor
+Assets/Scripts/Editor.meta
+Assets/Editor.meta
+docs/
+Assets/Sprites/
+Assets/Sprites.meta
+Recovery_*/

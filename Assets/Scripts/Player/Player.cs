@@ -148,6 +148,7 @@ public sealed class Player : MonoBehaviour, IInventoryOwner, IArsenalOwner, IDam
             _inventory,
             _arsenal,
             _weaponHandler,
+            Health,
             _soundSettings);
         _soundEffects.Start();
     }
