@@ -24,7 +24,7 @@
       </div>
       <div id="unity-warning"></div>
     </div>
-    <script src="Build/WebBuild.loader.js"></script>
+    <script src="Build/A-La-DOOM.loader.js"></script>
     <script>
       var container = document.querySelector("#unity-container");
       var canvas = document.querySelector("#unity-canvas");
@@ -57,12 +57,12 @@
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/WebBuild.loader.js";
+      var loaderUrl = buildUrl + "/A-La-DOOM.loader.js";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/WebBuild.data.unityweb",
-        frameworkUrl: buildUrl + "/WebBuild.framework.js.unityweb",
-        codeUrl: buildUrl + "/WebBuild.wasm.unityweb",
+        dataUrl: buildUrl + "/A-La-DOOM.data.unityweb",
+        frameworkUrl: buildUrl + "/A-La-DOOM.framework.js.unityweb",
+        codeUrl: buildUrl + "/A-La-DOOM.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "DefaultCompany",
         productName: "A-La-DOOM",
