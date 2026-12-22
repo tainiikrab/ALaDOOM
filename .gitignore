@@ -163,3 +163,8 @@ docs/
 Assets/Sprites/
 Assets/Sprites.meta
 Recovery_*/
+
+# WebGL build output and Burst intermediate artifacts
+/WebBuild/
+/Data/
+tmp_build_status.json
